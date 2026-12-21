@@ -1,9 +1,0 @@
-gradio>=5
-scikit-learn==1.6.1
-transformers==5.24.1
-torch
-praat-parselmouth
-librosa
-pandas
-numpy
-joblib
